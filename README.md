@@ -1,6 +1,6 @@
 # YouTube Auto Unmute
 
-A small Chrome extension that automatically unmutes YouTube videos every time you open a new one. Useful if your ad blocker (or YouTube itself) keeps muting videos when you click on them.
+A small Chrome extension made with Claude that automatically unmutes YouTube videos every time you open a new one. Useful if your ad blocker (or YouTube itself) keeps muting videos when you click on them.
 
 ## Installation
 
