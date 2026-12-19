@@ -2,17 +2,6 @@
 
 A small Chrome extension that automatically unmutes YouTube videos every time you open a new one. Useful if your ad blocker (or YouTube itself) keeps muting videos when you click on them.
 
-## Features
-
-- Unmutes videos automatically on watch pages and Shorts
-- Doesn't touch the muted hover previews on the homepage
-- Doesn't fight you if you mute a video yourself
-- Only runs on youtube.com, needs no permissions, and sends no data anywhere
-
-## Requirements
-
-- Google Chrome 111 or newer (also works in Edge, Brave and other Chromium browsers)
-
 ## Installation
 
 1. Click the green **Code** button at the top of this page and choose **Download ZIP**.
@@ -23,6 +12,17 @@ A small Chrome extension that automatically unmutes YouTube videos every time yo
 6. Reload any open YouTube tabs. Done!
 
 Tip: click the puzzle-piece icon in Chrome's toolbar and pin the extension if you want to see its icon.
+
+## Features
+
+- Unmutes videos automatically on watch pages and Shorts
+- Doesn't touch the muted hover previews on the homepage
+- Doesn't fight you if you mute a video yourself
+- Only runs on youtube.com, needs no permissions, and sends no data anywhere
+
+## Requirements
+
+- Google Chrome 111 or newer (also works in Edge, Brave and other Chromium browsers)
 
 ## How it works
 
